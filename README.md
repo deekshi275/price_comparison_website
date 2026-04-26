@@ -188,3 +188,6 @@ MIT License - feel free to use this project for learning or personal use.
 ---
 
 Happy coding! 🎉
+
+### Screenshot 02 - Placeholder
+![Screenshot 02](assets/screenshots/screenshot-02.png)

@@ -201,47 +201,4 @@ Happy coding! 🎉
 ### Screenshot 05 - Placeholder
 ![Screenshot 05](assets/screenshots/screenshot-05.png)
 
-### Screenshot 06 - Placeholder
-![Screenshot 06](assets/screenshots/screenshot-06.png)
 
-### Screenshot 07 - Placeholder
-![Screenshot 07](assets/screenshots/screenshot-07.png)
-
-### Screenshot 08 - Placeholder
-![Screenshot 08](assets/screenshots/screenshot-08.png)
-
-### Screenshot 09 - Placeholder
-![Screenshot 09](assets/screenshots/screenshot-09.png)
-
-### Screenshot 10 - Placeholder
-![Screenshot 10](assets/screenshots/screenshot-10.png)
-
-### Screenshot 11 - Placeholder
-![Screenshot 11](assets/screenshots/screenshot-11.png)
-
-### Screenshot 12 - Placeholder
-![Screenshot 12](assets/screenshots/screenshot-12.png)
-
-### Screenshot 13 - Placeholder
-![Screenshot 13](assets/screenshots/screenshot-13.png)
-
-### Screenshot 14 - Placeholder
-![Screenshot 14](assets/screenshots/screenshot-14.png)
-
-### Screenshot 15 - Placeholder
-![Screenshot 15](assets/screenshots/screenshot-15.png)
-
-### Screenshot 16 - Placeholder
-![Screenshot 16](assets/screenshots/screenshot-16.png)
-
-### Screenshot 17 - Placeholder
-![Screenshot 17](assets/screenshots/screenshot-17.png)
-
-### Screenshot 18 - Placeholder
-![Screenshot 18](assets/screenshots/screenshot-18.png)
-
-### Screenshot 19 - Placeholder
-![Screenshot 19](assets/screenshots/screenshot-19.png)
-
-### Screenshot 20 - Placeholder
-![Screenshot 20](assets/screenshots/screenshot-20.png)

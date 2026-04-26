@@ -191,3 +191,6 @@ Happy coding! 🎉
 
 ### Screenshot 02 - Placeholder
 ![Screenshot 02](assets/screenshots/screenshot-02.png)
+
+### Screenshot 03 - Placeholder
+![Screenshot 03](assets/screenshots/screenshot-03.png)

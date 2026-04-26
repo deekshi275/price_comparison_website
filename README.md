@@ -155,6 +155,18 @@ NODE_ENV=development
 - [ ] Product categories
 - [ ] User reviews and ratings
 
+## 🖼️ Project Photos / Screenshots
+
+Use this section to add hosted image links from your repo or image host.
+
+### How to add photos
+- Upload images to a folder like `assets/screenshots/`
+- Use markdown image syntax: `![Title](assets/screenshots/your-image.png)`
+- Keep image names simple, for example: `home-page.png`, `search-results.png`
+
+### Screenshot 01 - Homepage
+![Homepage](assets/screenshots/screenshot-01-homepage.png)
+
 ## 📖 Scripts Reference
 
 | Command | Description |
